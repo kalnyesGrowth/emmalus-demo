@@ -1,0 +1,1439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emma Lu's Party Rentals | Corpus Christi, TX — Bounce House & Inflatable Rentals</title>
+<meta name="description" content="Corpus Christi's #1 bounce house and inflatable rental company. Bounce houses from $140, water slides, obstacle courses, dunk tanks & concessions. Approved CCISD & City vendor. Call (361) 356-9770.">
+<meta name="keywords" content="bounce house rental Corpus Christi TX, inflatable rentals Corpus Christi, party rentals Corpus Christi, water slide rental Corpus Christi TX, obstacle course rental, moonwalk rental Corpus Christi, birthday party rentals Corpus Christi">
+<link rel="canonical" href="https://emmalus.com/">
+<meta property="og:title" content="Emma Lu's Party Rentals | Corpus Christi's Best Bounce House Rentals">
+<meta property="og:description" content="Turning Every Jump To Joy! Bounce houses, water slides, obstacle courses & more. State-inspected, family-owned, Corpus Christi TX.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://emmalus.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["LocalBusiness", "Store"],
+  "name": "Emma Lu's Party Rentals LLC",
+  "description": "Locally owned and family operated party rental company in Corpus Christi, TX. Specializing in bounce houses, water slides, obstacle courses, dunk tanks, and concession rentals.",
+  "url": "https://emmalus.com",
+  "telephone": "(361) 356-9770",
+  "email": "rentals@emmalus.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "6505 Robertson Drive",
+    "addressLocality": "Corpus Christi",
+    "addressRegion": "TX",
+    "postalCode": "78415",
+    "addressCountry": "US"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 27.7551,
+    "longitude": -97.4012
+  },
+  "areaServed": "Corpus Christi, TX and surrounding South Texas Coastal Bend",
+  "priceRange": "$$",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5.0",
+    "reviewCount": "17"
+  },
+  "sameAs": [
+    "https://www.facebook.com/EmmaLusPartyRentalsLLC",
+    "https://www.instagram.com/emmalusparty",
+    "https://www.tiktok.com/@emmaluspartyrentals"
+  ]
+}
+</script>
+<style>
+/* ═══════════════════════════════════════════
+   LIGHT PARTY THEME — TOKENS
+═══════════════════════════════════════════ */
+:root {
+  --bg:       #ffffff;
+  --bg-alt:   #f4f8ff;
+  --card:     #ffffff;
+  --card-alt: #f0f4ff;
+  --text:     #1a1a2e;
+  --gray:     #5f6368;
+  --gray-dim: #9aa0a6;
+  --border:   #e8eaed;
+  --accent:   #1a73e8;
+  --accent2:  #fbbc04;
+  --accent3:  #34a853;
+  --shadow:   0 2px 12px rgba(0,0,0,0.08);
+  --shadow-lg:0 8px 32px rgba(0,0,0,0.12);
+}
+html { background: var(--bg); }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  margin: 0; padding: 0;
+  padding-bottom: 72px;
+  overflow-x: hidden;
+}
+*, *::before, *::after { box-sizing: border-box; }
+
+/* ═══════════════════════════════════════════
+   ANIMATED CONFETTI BACKGROUND
+═══════════════════════════════════════════ */
+#confetti-canvas {
+  position: fixed; inset: 0;
+  z-index: -1; pointer-events: none;
+  width: 100%; height: 100%;
+}
+
+/* Hero — Higgsfield banner image */
+#hero {
+  background:
+    url('https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260510_031515_001fa09a-cb45-458c-8e95-40721cc5db05.png')
+    center/cover no-repeat;
+  position: relative; overflow: hidden;
+}
+#hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    160deg,
+    rgba(5,12,40,0.78) 0%,
+    rgba(5,12,40,0.72) 50%,
+    rgba(5,12,40,0.75) 100%
+  );
+  pointer-events: none;
+}
+
+/* ═══════════════════════════════════════════
+   NAV — white clean
+═══════════════════════════════════════════ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 100;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 32px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border);
+  box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+}
+.nav-logo {
+  font-size: 1.3rem; font-weight: 800;
+  color: var(--text); text-decoration: none;
+  letter-spacing: -0.3px;
+}
+.nav-logo span { color: var(--accent); }
+.nav-links {
+  display: flex; gap: 28px; list-style: none;
+  margin: 0; padding: 0;
+}
+.nav-links a {
+  color: var(--gray); text-decoration: none;
+  font-size: 0.9rem; transition: color 0.2s;
+}
+.nav-links a:hover { color: var(--accent); }
+.nav-cta {
+  background: var(--accent);
+  color: #fff; border: none;
+  padding: 10px 22px; border-radius: 8px;
+  font-size: 0.9rem; font-weight: 700;
+  cursor: pointer; text-decoration: none;
+  transition: background 0.2s, transform 0.15s;
+  box-shadow: 0 2px 8px rgba(26,115,232,0.3);
+}
+.nav-cta:hover { background: #1557b0; transform: translateY(-1px); }
+#hamburger-btn {
+  display: none; background: none; border: none;
+  color: var(--text); font-size: 1.5rem;
+  cursor: pointer; padding: 4px;
+}
+@media (max-width: 768px) {
+  .nav-links { display: none; }
+  #hamburger-btn { display: block; }
+  nav { padding: 12px 20px; }
+}
+
+/* Mobile menu */
+.mobile-menu {
+  display: none; position: fixed; inset: 0;
+  z-index: 101;
+  background: rgba(255,255,255,0.98);
+  flex-direction: column; align-items: center; justify-content: center;
+  gap: 32px; text-align: center;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  color: var(--text); text-decoration: none;
+  font-size: 1.4rem; font-weight: 600;
+}
+.mobile-menu .m-close {
+  position: absolute; top: 20px; right: 20px;
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 1.4rem; cursor: pointer;
+  color: var(--text);
+  background: var(--bg-alt);
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  transition: background 0.22s;
+}
+.mobile-menu .m-close:hover { background: var(--border); }
+.mobile-menu .nav-cta { margin-top: 8px; }
+
+/* ═══════════════════════════════════════════
+   HERO — on top of banner image
+═══════════════════════════════════════════ */
+#hero {
+  min-height: 100vh;
+  display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  text-align: center;
+  padding: 130px 20px 90px;
+  position: relative; z-index: 0;
+}
+.hero-badge {
+  display: inline-block;
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.4);
+  color: #fff;
+  padding: 6px 18px; border-radius: 99px;
+  font-size: 0.8rem; font-weight: 700;
+  letter-spacing: 0.6px; margin-bottom: 22px;
+  text-transform: uppercase;
+  backdrop-filter: blur(6px);
+}
+#hero h1 {
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  font-weight: 900; line-height: 1.06;
+  margin: 0 0 20px; max-width: 900px;
+  color: #ffffff;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.6), 0 4px 24px rgba(0,0,0,0.5);
+}
+#hero h1 span { color: var(--accent2); }
+#hero p {
+  font-size: clamp(1rem, 2vw, 1.22rem);
+  color: #ffffff; max-width: 580px;
+  line-height: 1.7; margin: 0 0 32px;
+  text-shadow: 0 1px 3px rgba(0,0,0,0.7), 0 2px 12px rgba(0,0,0,0.5);
+  font-weight: 500;
+}
+.hero-pills {
+  display: flex; flex-wrap: wrap; gap: 10px;
+  justify-content: center; margin-bottom: 36px;
+}
+.hero-pills span {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.35);
+  padding: 8px 18px; border-radius: 99px;
+  font-size: 0.85rem; color: #fff;
+  font-weight: 600;
+  backdrop-filter: blur(6px);
+}
+.hero-btns {
+  display: flex; gap: 14px; flex-wrap: wrap;
+  justify-content: center; margin-bottom: 56px;
+}
+.btn-primary {
+  background: var(--accent);
+  color: #fff; padding: 16px 32px;
+  border-radius: 8px; font-size: 1rem;
+  font-weight: 700; text-decoration: none;
+  box-shadow: 0 4px 20px rgba(26,115,232,0.5);
+  transition: all 0.2s;
+}
+.btn-primary:hover {
+  background: #1557b0;
+  box-shadow: 0 6px 28px rgba(26,115,232,0.65);
+  transform: translateY(-2px);
+}
+.btn-secondary {
+  background: rgba(255,255,255,0.15);
+  color: #fff; padding: 16px 32px;
+  border-radius: 8px; font-size: 1rem;
+  font-weight: 700; text-decoration: none;
+  border: 2px solid rgba(255,255,255,0.55);
+  backdrop-filter: blur(6px);
+  transition: all 0.2s;
+}
+.btn-secondary:hover {
+  background: rgba(255,255,255,0.25);
+  transform: translateY(-2px);
+}
+.hero-content {
+  position: relative; z-index: 2;
+  display: flex; flex-direction: column;
+  align-items: center; width: 100%;
+}
+/* Stats bar — frosted glass over the banner */
+.stats-bar {
+  display: flex; gap: 0; flex-wrap: wrap;
+  justify-content: center;
+  background: rgba(255,255,255,0.14);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 16px;
+  padding: 22px 40px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+.stat {
+  text-align: center; padding: 0 28px;
+  border-right: 1px solid rgba(255,255,255,0.2);
+}
+.stat:last-child { border-right: none; }
+.stat-num {
+  display: block; font-size: 1.8rem;
+  font-weight: 900; color: var(--accent2);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 0.72rem; color: rgba(255,255,255,0.75);
+  text-transform: uppercase; letter-spacing: 0.5px;
+  margin-top: 4px; display: block;
+}
+@media (max-width: 640px) {
+  .stats-bar { padding: 16px 12px; }
+  .stat { padding: 8px 14px; }
+}
+
+/* ═══════════════════════════════════════════
+   MARQUEE
+═══════════════════════════════════════════ */
+.marquee-wrap {
+  overflow: hidden;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  background: var(--accent);
+  padding: 13px 0;
+}
+.marquee-track {
+  display: flex; gap: 48px;
+  width: max-content;
+  animation: marquee 28s linear infinite;
+}
+.marquee-track span {
+  font-size: 0.82rem; font-weight: 700;
+  color: rgba(255,255,255,0.9); white-space: nowrap;
+  text-transform: uppercase; letter-spacing: 0.6px;
+}
+.marquee-track span::before { content: "✦ "; color: rgba(255,255,255,0.5); }
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+/* ═══════════════════════════════════════════
+   SECTIONS — shared
+═══════════════════════════════════════════ */
+section { padding: 80px 20px; }
+.container { max-width: 1100px; margin: 0 auto; }
+.section-tag {
+  display: inline-block;
+  background: rgba(26,115,232,0.08);
+  color: var(--accent); font-size: 0.75rem;
+  font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; margin-bottom: 12px;
+  padding: 4px 12px; border-radius: 4px;
+}
+.section-title {
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  font-weight: 800; line-height: 1.15;
+  margin: 0 0 14px; color: var(--text);
+}
+.section-sub {
+  color: var(--gray); font-size: 1.05rem;
+  line-height: 1.7; max-width: 600px;
+  margin: 0 0 48px;
+}
+
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+/* ═══════════════════════════════════════════
+   PRODUCTS GRID
+═══════════════════════════════════════════ */
+#products { background: var(--bg-alt); }
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+.product-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+  box-shadow: var(--shadow);
+}
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+.product-img {
+  width: 100%; height: 200px;
+  object-fit: cover; display: block;
+  background: #f0f4ff;
+}
+.product-body { padding: 20px; }
+.product-icon { font-size: 1.8rem; margin-bottom: 10px; }
+.product-name {
+  font-size: 1.1rem; font-weight: 700;
+  margin: 0 0 8px; color: var(--text);
+}
+.product-desc {
+  font-size: 0.88rem; color: var(--gray);
+  line-height: 1.6; margin: 0 0 12px;
+}
+.product-price {
+  font-size: 0.92rem; font-weight: 700;
+  color: var(--accent);
+}
+
+/* ═══════════════════════════════════════════
+   REVIEWS — Google Native Style
+═══════════════════════════════════════════ */
+#reviews { background: #fff; }
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+.review-card {
+  background: #fff;
+  border: 1px solid #dadce0;
+  border-radius: 12px; padding: 20px;
+  box-shadow: 0 1px 6px rgba(32,33,36,0.18), 0 1px 1px rgba(0,0,0,0.07);
+  transition: box-shadow 0.2s;
+  position: relative;
+}
+.review-card:hover { box-shadow: 0 4px 16px rgba(32,33,36,0.22); }
+/* Google G logo top-right */
+.review-g {
+  position: absolute; top: 16px; right: 18px;
+  width: 20px; height: 20px;
+}
+.review-top {
+  display: flex; align-items: center; gap: 12px;
+  margin-bottom: 12px;
+}
+.review-avatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 1rem; color: #fff;
+  flex-shrink: 0;
+}
+.review-meta { flex: 1; min-width: 0; }
+.review-name {
+  font-size: 0.9rem; font-weight: 600;
+  color: #202124; margin: 0 0 2px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.review-date { font-size: 0.75rem; color: #70757a; }
+.review-stars {
+  display: flex; gap: 1px; margin-bottom: 10px;
+}
+.review-stars svg { width: 16px; height: 16px; fill: #fbbc04; }
+.review-text {
+  font-size: 0.88rem; color: #3c4043;
+  line-height: 1.6; margin: 0;
+}
+.review-source {
+  display: flex; align-items: center; gap: 5px;
+  margin-top: 14px; padding-top: 12px;
+  border-top: 1px solid #f1f3f4;
+  font-size: 0.75rem; color: #70757a;
+}
+.review-source svg { width: 14px; height: 14px; }
+
+/* ═══════════════════════════════════════════
+   WHY US
+═══════════════════════════════════════════ */
+#why {
+  background: linear-gradient(135deg, #e8f4fd 0%, #f0f7ff 100%);
+  position: relative; overflow: hidden;
+}
+#why::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image: url('https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_200430_0226757d-7b28-4b99-a04c-bfd626a6af5c.png');
+  background-size: cover; background-position: center;
+  opacity: 0.08;
+}
+#why .container { position: relative; z-index: 1; }
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px; margin-top: 48px;
+}
+.why-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px; padding: 28px;
+  box-shadow: var(--shadow);
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+.why-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.why-icon { font-size: 2.4rem; margin-bottom: 16px; }
+.why-title {
+  font-size: 1.1rem; font-weight: 700;
+  margin: 0 0 10px; color: var(--text);
+}
+.why-desc {
+  font-size: 0.9rem; color: var(--gray);
+  line-height: 1.65;
+}
+
+/* ═══════════════════════════════════════════
+   HOURS & LOCATION
+═══════════════════════════════════════════ */
+#location { background: var(--bg-alt); }
+.location-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px; align-items: start;
+}
+@media (max-width: 700px) { .location-grid { grid-template-columns: 1fr; } }
+.hours-table { width: 100%; border-collapse: collapse; }
+.hours-table tr { border-bottom: 1px solid var(--border); }
+.hours-table td {
+  padding: 12px 0; font-size: 0.92rem;
+  color: var(--gray);
+}
+.hours-table td:last-child { text-align: right; font-weight: 600; color: var(--text); }
+.hours-table tr.today td { color: var(--accent); font-weight: 700; background: rgba(26,115,232,0.04); }
+.hours-table tr.today td:last-child { color: var(--accent); }
+.map-wrap { border-radius: 12px; overflow: hidden; border: 1px solid var(--border); box-shadow: var(--shadow); }
+.map-wrap iframe { display: block; width: 100%; height: 260px; border: none; }
+.map-link {
+  display: block; text-align: center;
+  padding: 12px; background: #fff;
+  color: var(--accent); font-size: 0.88rem;
+  font-weight: 600; text-decoration: none;
+  border-top: 1px solid var(--border);
+}
+.map-link:hover { background: var(--bg-alt); }
+.contact-info { margin-top: 24px; }
+.contact-info p { color: var(--gray); font-size: 0.95rem; margin: 8px 0; }
+.contact-info a { color: var(--accent); text-decoration: none; font-weight: 600; }
+
+/* ═══════════════════════════════════════════
+   BLOG
+═══════════════════════════════════════════ */
+#blog { background: var(--bg-alt); }
+.blog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 24px;
+}
+.blog-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 16px; overflow: hidden;
+  transition: transform 0.25s, box-shadow 0.25s;
+  box-shadow: var(--shadow);
+}
+.blog-card:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); }
+.blog-img { width: 100%; height: 180px; object-fit: cover; display: block; background: #e8f4fd; }
+.blog-body { padding: 22px; }
+.blog-tag { font-size: 0.72rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; }
+.blog-title { font-size: 1.05rem; font-weight: 700; margin: 8px 0 10px; line-height: 1.4; color: var(--text); }
+.blog-excerpt { font-size: 0.88rem; color: var(--gray); line-height: 1.65; margin: 0 0 16px; }
+.blog-read { font-size: 0.85rem; color: var(--accent); font-weight: 600; text-decoration: none; }
+
+/* Blog article full text */
+.blog-article { display: none; }
+.blog-article.open { display: block; }
+.blog-article-body {
+  padding: 32px; font-size: 0.95rem;
+  color: var(--gray); line-height: 1.8;
+  border-top: 1px solid var(--border);
+}
+.blog-article-body h2 { color: var(--text); font-size: 1.2rem; margin: 24px 0 10px; }
+.blog-article-body p { margin: 0 0 16px; }
+.blog-article-body .article-cta {
+  display: inline-block;
+  background: var(--accent); color: #fff;
+  padding: 12px 24px; border-radius: 8px;
+  text-decoration: none; font-weight: 700;
+  margin-top: 16px;
+}
+
+/* ═══════════════════════════════════════════
+   FAQ
+═══════════════════════════════════════════ */
+#faq { background: #fff; }
+.faq-list { max-width: 780px; margin: 0 auto; }
+.faq-item {
+  border-bottom: 1px solid var(--border);
+}
+.faq-q {
+  width: 100%; background: none; border: none;
+  color: var(--text); text-align: left;
+  padding: 20px 0; font-size: 1rem;
+  font-weight: 600; cursor: pointer;
+  display: flex; justify-content: space-between;
+  align-items: center; gap: 16px;
+}
+.faq-q::after { content: "+"; color: var(--accent); font-size: 1.4rem; flex-shrink: 0; }
+.faq-item.open .faq-q::after { content: "−"; }
+.faq-a {
+  display: none; padding: 0 0 20px;
+  font-size: 0.93rem; color: var(--gray);
+  line-height: 1.7;
+}
+.faq-item.open .faq-a { display: block; }
+
+/* ═══════════════════════════════════════════
+   CTA BANNER
+═══════════════════════════════════════════ */
+#cta-banner {
+  text-align: center;
+  background: linear-gradient(135deg, #1a73e8 0%, #1557b0 100%);
+  padding: 80px 20px;
+}
+#cta-banner h2 { font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 900; margin: 0 0 16px; color: #fff; }
+#cta-banner p { color: rgba(255,255,255,0.82); font-size: 1.1rem; margin: 0 0 36px; }
+.cta-phone {
+  display: block; font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 900; color: #fff;
+  text-decoration: none; margin-bottom: 28px;
+  letter-spacing: -1px;
+}
+.cta-phone:hover { text-decoration: underline; color: #fbbc04; }
+.cta-btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+#cta-banner .btn-primary { background: #fff; color: var(--accent); box-shadow: none; }
+#cta-banner .btn-primary:hover { background: #f0f4ff; }
+#cta-banner .btn-secondary { background: rgba(255,255,255,0.12); color: #fff; border-color: rgba(255,255,255,0.4); }
+
+/* ═══════════════════════════════════════════
+   FOOTER
+═══════════════════════════════════════════ */
+footer {
+  background: #1a1a2e;
+  border-top: 1px solid rgba(255,255,255,0.07);
+  padding: 48px 20px 32px;
+}
+.footer-grid {
+  max-width: 1100px; margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+}
+@media (max-width: 640px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }
+.footer-brand p { color: rgba(255,255,255,0.55); font-size: 0.88rem; line-height: 1.7; margin: 10px 0 16px; }
+.footer-social { display: flex; gap: 12px; }
+.footer-social a {
+  width: 36px; height: 36px; border-radius: 8px;
+  background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12);
+  display: flex; align-items: center; justify-content: center;
+  color: rgba(255,255,255,0.6); font-size: 0.9rem; text-decoration: none;
+  transition: all 0.2s;
+}
+.footer-social a:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
+.footer-col h4 { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.5px; margin: 0 0 14px; color: rgba(255,255,255,0.4); }
+.footer-col ul { list-style: none; margin: 0; padding: 0; }
+.footer-col ul li { margin-bottom: 8px; }
+.footer-col ul li a { color: rgba(255,255,255,0.6); text-decoration: none; font-size: 0.88rem; transition: color 0.2s; }
+.footer-col ul li a:hover { color: #fff; }
+.footer-bottom {
+  max-width: 1100px; margin: 32px auto 0;
+  padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.08);
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 10px;
+  font-size: 0.78rem; color: rgba(255,255,255,0.35);
+}
+.nav-logo-footer { color: #fff !important; }
+
+/* ═══════════════════════════════════════════
+   MOBILE STICKY BAR
+═══════════════════════════════════════════ */
+.mobile-sticky {
+  display: none;
+  position: fixed; bottom: 0; left: 0; right: 0;
+  z-index: 90; padding: 10px 16px; gap: 10px;
+  background: rgba(255,255,255,0.97);
+  border-top: 1px solid var(--border);
+  box-shadow: 0 -2px 12px rgba(0,0,0,0.08);
+}
+@media (max-width: 768px) { .mobile-sticky { display: flex; } }
+.ms-call, .ms-dir {
+  flex: 1; padding: 13px 10px;
+  border-radius: 8px; font-size: 0.9rem;
+  font-weight: 700; text-align: center;
+  text-decoration: none;
+}
+.ms-call { background: var(--accent); color: #fff; }
+.ms-dir { background: var(--bg-alt); color: var(--accent); border: 1px solid var(--border); }
+</style>
+</head>
+<body>
+
+<!-- Animated confetti canvas — CSS-only animated bg -->
+<canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Emma <span>Lu's</span></a>
+  <ul class="nav-links">
+    <li><a href="#products">Rentals</a></li>
+    <li><a href="#reviews">Reviews</a></li>
+    <li><a href="#location">Location</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#blog">Blog</a></li>
+  </ul>
+  <a href="tel:3613569770" class="nav-cta">📞 Call Now</a>
+  <button id="hamburger-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation" aria-hidden="true">
+  <button class="m-close" id="menu-close" aria-label="Close menu">✕</button>
+  <a href="#products" class="menu-link">Rentals</a>
+  <a href="#reviews" class="menu-link">Reviews</a>
+  <a href="#location" class="menu-link">Location</a>
+  <a href="#faq" class="menu-link">FAQ</a>
+  <a href="#blog" class="menu-link">Blog</a>
+  <a href="tel:3613569770" class="nav-cta menu-link">📞 Call Now</a>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════ -->
+<section id="hero">
+  <div class="hero-content">
+    <div class="hero-badge">⭐ Corpus Christi's #1 Party Rental Company</div>
+    <h1>Turning Every <span>Jump</span> Into Joy</h1>
+    <p>Stress-Free. Fun. Done. Clean, state-inspected inflatables delivered, set up, and taken down — so you enjoy every moment of your event.</p>
+    <div class="hero-pills">
+      <span>🏰 Bounce Houses</span>
+      <span>💦 Water Slides</span>
+      <span>🏁 Obstacle Courses</span>
+      <span>🎯 Dunk Tanks</span>
+      <span>🍿 Concessions</span>
+      <span>🎪 Combo Units</span>
+    </div>
+    <div class="hero-btns">
+      <a href="tel:3613569770" class="btn-primary">📞 Book Now — (361) 356-9770</a>
+      <a href="#location" class="btn-secondary">📍 Get Directions</a>
+    </div>
+    <div class="stats-bar">
+      <div class="stat">
+        <span class="stat-num">5.0★</span>
+        <span class="stat-label">Google Rating</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">17+</span>
+        <span class="stat-label">5-Star Reviews</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">100%</span>
+        <span class="stat-label">State Inspected</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">City</span>
+        <span class="stat-label">Approved Vendor</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-wrap" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Bounce Houses</span>
+    <span>Water Slides</span>
+    <span>Obstacle Courses</span>
+    <span>Dunk Tanks</span>
+    <span>Dry Combo Units</span>
+    <span>Wet Combo Units</span>
+    <span>Popcorn Machines</span>
+    <span>Snow Cone Machines</span>
+    <span>Birthday Parties</span>
+    <span>Corporate Events</span>
+    <span>School Field Days</span>
+    <span>Church Festivals</span>
+    <span>Family Reunions</span>
+    <span>Charity Events</span>
+    <span>CCISD Approved Vendor</span>
+    <span>City of Corpus Christi Approved</span>
+    <!-- duplicate for seamless loop -->
+    <span>Bounce Houses</span>
+    <span>Water Slides</span>
+    <span>Obstacle Courses</span>
+    <span>Dunk Tanks</span>
+    <span>Dry Combo Units</span>
+    <span>Wet Combo Units</span>
+    <span>Popcorn Machines</span>
+    <span>Snow Cone Machines</span>
+    <span>Birthday Parties</span>
+    <span>Corporate Events</span>
+    <span>School Field Days</span>
+    <span>Church Festivals</span>
+    <span>Family Reunions</span>
+    <span>Charity Events</span>
+    <span>CCISD Approved Vendor</span>
+    <span>City of Corpus Christi Approved</span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════
+     PRODUCTS & SERVICES
+═══════════════════════════════════════════ -->
+<section id="products">
+  <div class="container">
+    <span class="section-tag reveal">Our Inventory</span>
+    <h2 class="section-title reveal">Everything You Need for an Unforgettable Event</h2>
+    <p class="section-sub reveal">Locally owned, family operated. All units are 3-step cleaned, sanitized, and state-inspected. Delivery, setup & teardown always included.</p>
+    <div class="products-grid">
+
+      <div class="product-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_200416_0c6475bc-7a03-4204-9d90-0414d2d110a6.png" alt="Bounce Houses" class="product-img" loading="lazy">
+        <div class="product-body">
+          <div class="product-icon">🏰</div>
+          <div class="product-name">Bounce Houses</div>
+          <div class="product-desc">Cotton Candy, Melting Arctic, Mermaid & Titanium bouncers — perfect for backyard birthdays, school events, and family reunions.</div>
+          <div class="product-price">From $140 · Delivery & Setup Included</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_201325_84efb484-a953-4381-a0dd-e219bdaa053d.png" alt="Water Slides" class="product-img" loading="lazy">
+        <div class="product-body">
+          <div class="product-icon">💦</div>
+          <div class="product-name">Water Slides</div>
+          <div class="product-desc">Beat the Corpus Christi heat! 15ft–19ft water slides including Melting Arctic, Titanium, Mermaid, Poseidon & Thunder slide models.</div>
+          <div class="product-price">From $300 · Includes 25ft Water Hose</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_200419_cf483c1d-0949-49f9-858d-14bbfb05d078.png" alt="Obstacle Courses" class="product-img" loading="lazy">
+        <div class="product-body">
+          <div class="product-icon">🏁</div>
+          <div class="product-name">Obstacle Courses</div>
+          <div class="product-desc">40ft, 45ft, 50ft, and 70ft inflatable obstacle courses. Dry or wet options. Perfect for corporate events, school field days & large parties.</div>
+          <div class="product-price">From $350 · Multiple Sizes Available</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_200425_4c2ba4e0-73ec-4f3a-a808-13c76580a043.png" alt="Combo Units" class="product-img" loading="lazy">
+        <div class="product-body">
+          <div class="product-icon">🎪</div>
+          <div class="product-name">Combo Units</div>
+          <div class="product-desc">Dual-lane and 5-in-1 combos with bounce, slide & more. Available dry or wet. Cotton Candy, Mermaid, Titanium, Paradise & Melting Arctic themes.</div>
+          <div class="product-price">From $250 Dry · $300 Wet</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_200848_2743ea84-aed7-40a8-a315-da28954e35f8.png" alt="Dunk Tank" class="product-img" loading="lazy">
+        <div class="product-body">
+          <div class="product-icon">🎯</div>
+          <div class="product-name">Dunk Tank</div>
+          <div class="product-desc">The ultimate crowd-pleaser! Great for school fundraisers, corporate events, and neighborhood block parties. Always a hit with all ages.</div>
+          <div class="product-price">From $300 · Always a Crowd Favorite</div>
+        </div>
+      </div>
+
+      <div class="product-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_200427_104483d0-b1e2-49dd-9fb9-16fd553da881.png" alt="Concession Items" class="product-img" loading="lazy">
+        <div class="product-body">
+          <div class="product-icon">🍿</div>
+          <div class="product-name">Concession Machines</div>
+          <div class="product-desc">Popcorn machines and snow cone machines to take your event to the next level. Add the full party experience for every guest.</div>
+          <div class="product-price">From $85 Each · Bundle & Save</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     GOOGLE REVIEWS
+═══════════════════════════════════════════ -->
+<section id="reviews">
+  <div class="container">
+    <span class="section-tag reveal">Google Reviews</span>
+    <h2 class="section-title reveal">What Corpus Christi Parents Are Saying</h2>
+    <p class="section-sub reveal">5.0 ★ rating across 17+ verified reviews. Real families. Real events. Real results.</p>
+    <!-- Google G SVG reusable symbol -->
+    <svg style="display:none">
+      <symbol id="google-g" viewBox="0 0 24 24">
+        <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+        <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+        <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
+        <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+      </symbol>
+    </svg>
+
+    <div class="reviews-grid">
+
+      <div class="review-card reveal">
+        <svg class="review-g" aria-hidden="true"><use href="#google-g"/></svg>
+        <div class="review-top">
+          <div class="review-avatar" style="background:#ea4335">L</div>
+          <div class="review-meta">
+            <div class="review-name">Lauren Prewett</div>
+            <div class="review-date">1 year ago</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">So easy to work with! Competitive prices, great communication, prompt responses. Would absolutely use them again.</p>
+        <div class="review-source">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#google-g"/></svg>
+          Posted on Google
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <svg class="review-g" aria-hidden="true"><use href="#google-g"/></svg>
+        <div class="review-top">
+          <div class="review-avatar" style="background:#1a73e8">J</div>
+          <div class="review-meta">
+            <div class="review-name">Joe Cicco</div>
+            <div class="review-date">1 year ago</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Hands down, 100% the company to go with. Emma Lu's showed up when others didn't. Reliable, professional, and the kids had a blast.</p>
+        <div class="review-source">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#google-g"/></svg>
+          Posted on Google
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <svg class="review-g" aria-hidden="true"><use href="#google-g"/></svg>
+        <div class="review-top">
+          <div class="review-avatar" style="background:#34a853">D</div>
+          <div class="review-meta">
+            <div class="review-name">David Sanches</div>
+            <div class="review-date">2 years ago</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Outstanding customer service from the first contact all the way to the set up and break down crew. Truly a 5-star experience from start to finish.</p>
+        <div class="review-source">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#google-g"/></svg>
+          Posted on Google
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <svg class="review-g" aria-hidden="true"><use href="#google-g"/></svg>
+        <div class="review-top">
+          <div class="review-avatar" style="background:#f9ab00">J</div>
+          <div class="review-meta">
+            <div class="review-name">Jordan Thompson</div>
+            <div class="review-date">1 year ago</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">The booking process was so easy and I appreciated being able to communicate by text. Email confirmations for dates, equipment, and costs. Very organized!</p>
+        <div class="review-source">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#google-g"/></svg>
+          Posted on Google
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <svg class="review-g" aria-hidden="true"><use href="#google-g"/></svg>
+        <div class="review-top">
+          <div class="review-avatar" style="background:#e37400">K</div>
+          <div class="review-meta">
+            <div class="review-name">Kristine Sliffe</div>
+            <div class="review-date">4 years ago</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Bounce house was clean! Customer service was friendly and helpful. Price was very reasonable. I called 3 other places — Emma Lu's was the most cost-effective!</p>
+        <div class="review-source">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#google-g"/></svg>
+          Posted on Google
+        </div>
+      </div>
+
+      <div class="review-card reveal">
+        <svg class="review-g" aria-hidden="true"><use href="#google-g"/></svg>
+        <div class="review-top">
+          <div class="review-avatar" style="background:#a142f4">C</div>
+          <div class="review-meta">
+            <div class="review-name">Charity Event Organizer</div>
+            <div class="review-date">2 years ago</div>
+          </div>
+        </div>
+        <div class="review-stars">
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">They went above and beyond to help our charity event. Because of them, we brought joy to hundreds of children and raised thousands of dollars. Amazing team!</p>
+        <div class="review-source">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#google-g"/></svg>
+          Posted on Google
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     WHY US
+═══════════════════════════════════════════ -->
+<section id="why">
+  <div class="why-bg"></div>
+  <div class="container">
+    <span class="section-tag reveal">Why Choose Us</span>
+    <h2 class="section-title reveal">Nobody Knows Party Rentals Like We Do</h2>
+    <p class="section-sub reveal">When you rent from us, you're not just renting equipment — you're gaining an experienced partner committed to making your event stress-free and unforgettable.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🔍</div>
+        <div class="why-title">3-Step Clean Promise</div>
+        <div class="why-desc">Every unit is swept, deep-cleaned with commercial vinyl sanitizer, and inspected before your event. Your guests' safety is our top priority.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">✅</div>
+        <div class="why-title">City & CCISD Approved</div>
+        <div class="why-desc">Approved vendor for the City of Corpus Christi and CCISD. State of Texas annual inspections. Full insurance coverage. We show up when others don't.</div>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🏠</div>
+        <div class="why-title">Locally Owned & Family Operated</div>
+        <div class="why-desc">South Texas neighbors serving South Texas families. We treat every event like it's our own — because to us, your party matters personally.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     HOURS & LOCATION
+═══════════════════════════════════════════ -->
+<section id="location">
+  <div class="container">
+    <span class="section-tag reveal">Find Us</span>
+    <h2 class="section-title reveal">Hours & Location</h2>
+    <div class="location-grid">
+      <div>
+        <p class="section-sub reveal" style="margin-bottom:24px;">Serving all of Corpus Christi and the South Texas Coastal Bend. We deliver, set up, and pick up — you just enjoy the party.</p>
+        <table class="hours-table reveal" id="hours-table">
+          <tr data-day="0"><td>Sunday</td><td>By Appointment</td></tr>
+          <tr data-day="1"><td>Monday</td><td>By Appointment</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>By Appointment</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>By Appointment</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>By Appointment</td></tr>
+          <tr data-day="5"><td>Friday</td><td>By Appointment</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>By Appointment</td></tr>
+        </table>
+        <div class="contact-info reveal">
+          <p>📍 6505 Robertson Drive, Corpus Christi, TX 78415</p>
+          <p>📞 <a href="tel:3613569770">(361) 356-9770</a></p>
+          <p>✉️ <a href="mailto:rentals@emmalus.com">rentals@emmalus.com</a></p>
+          <p>🌐 Serving all of South Texas Coastal Bend</p>
+        </div>
+      </div>
+      <div class="reveal">
+        <div class="map-wrap">
+          <iframe
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-97.4212%2C27.7451%2C-97.3812%2C27.7651&layer=mapnik&marker=27.7551%2C-97.4012"
+            loading="lazy"
+            title="Emma Lu's Party Rentals location map">
+          </iframe>
+          <a href="https://maps.google.com/?q=6505+Robertson+Drive+Corpus+Christi+TX+78415" target="_blank" rel="noopener" class="map-link">
+            📍 Open in Google Maps →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     BLOG
+═══════════════════════════════════════════ -->
+<section id="blog">
+  <div class="container">
+    <span class="section-tag reveal">Local Guide</span>
+    <h2 class="section-title reveal">Party Rental Tips & Corpus Christi Event Guide</h2>
+    <p class="section-sub reveal">Everything you need to know about planning the perfect party in South Texas.</p>
+    <div class="blog-grid">
+
+      <div class="blog-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_201811_d14bfcba-2be8-4d98-80fe-89ad3607eaca.png" alt="Bounce House Rental Corpus Christi TX" class="blog-img" loading="lazy">
+        <div class="blog-body">
+          <div class="blog-tag">Party Planning</div>
+          <div class="blog-title">Bounce House Rental in Corpus Christi, TX: Everything You Need to Know</div>
+          <div class="blog-excerpt">Planning a birthday party or backyard event in Corpus Christi? Here's your complete guide to renting a bounce house — what to look for, safety tips, and why local beats national chains every time.</div>
+          <a href="#article-1" class="blog-read" onclick="toggleArticle('article-1',event)">Read More →</a>
+        </div>
+        <div class="blog-article" id="article-1">
+          <div class="blog-article-body">
+            <h2>Why Corpus Christi Families Love Bounce House Rentals</h2>
+            <p>Corpus Christi's warm Gulf Coast weather makes it the perfect setting for outdoor parties year-round. Whether you're planning a birthday bash in the backyard or a neighborhood block party, a bounce house rental from Emma Lu's Party Rentals is the guaranteed crowd-pleaser that keeps kids entertained for hours.</p>
+            <h2>What to Look for When Renting a Bounce House in Corpus Christi</h2>
+            <p>Not all bounce house rental companies are the same. Here's what separates Emma Lu's from the competition: state inspection compliance, a 3-step cleaning protocol (sweep, sanitize, inspect), annual safety certifications, and full insurance coverage. Always ask your rental company for proof of insurance and state inspection before booking.</p>
+            <h2>How Much Does a Bounce House Rental Cost in Corpus Christi, TX?</h2>
+            <p>At Emma Lu's Party Rentals, bounce houses start at just $140 — that includes delivery, professional setup, and teardown. No hidden fees, no surprises. We serve all of Corpus Christi and the South Texas Coastal Bend. We also offer weekday specials — just call or text to ask!</p>
+            <h2>Can You Set Up a Bounce House on Cement or Indoors?</h2>
+            <p>Yes! Emma Lu's inflatables can be set up on grass, cement, concrete, asphalt, or indoors with the right anchoring system. The only surface we don't service is sand or beach — for safety reasons. Our team handles all setup, so you never have to worry about the technical details.</p>
+            <h2>Book Your Bounce House Rental in Corpus Christi Today</h2>
+            <p>Emma Lu's Party Rentals is Corpus Christi's most trusted inflatable rental company. Approved City of Corpus Christi and CCISD vendor. 5.0 ★ on Google. Call or text us to check availability for your event date.</p>
+            <a href="tel:3613569770" class="article-cta">📞 Book Now — (361) 356-9770</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_202013_83489ada-ae06-46cc-985d-55630624bf53.png" alt="Best Water Slides Near Corpus Christi TX" class="blog-img" loading="lazy">
+        <div class="blog-body">
+          <div class="blog-tag">Summer Fun</div>
+          <div class="blog-title">Best Water Slide Rentals Near Corpus Christi — Beat the Texas Heat in Style</div>
+          <div class="blog-excerpt">South Texas summers hit hard. Water slide rentals are the ultimate upgrade for any backyard party. Here's everything you need to know about renting an inflatable water slide in Corpus Christi.</div>
+          <a href="#article-2" class="blog-read" onclick="toggleArticle('article-2',event)">Read More →</a>
+        </div>
+        <div class="blog-article" id="article-2">
+          <div class="blog-article-body">
+            <h2>Why Water Slide Rentals Are Perfect for Corpus Christi Summers</h2>
+            <p>With temperatures regularly hitting the 90s and Gulf humidity making it feel even hotter, Corpus Christi summers call for a serious cool-down solution. An inflatable water slide from Emma Lu's Party Rentals transforms any backyard into a splash park that kids (and adults!) will be talking about for years.</p>
+            <h2>What Water Slides Does Emma Lu's Offer?</h2>
+            <p>Emma Lu's Party Rentals carries 15ft and 19ft water slide models including the popular Melting Arctic, Titanium, Mermaid, Poseidon, and Thunder slides. Starting at $300, each rental includes delivery to your Corpus Christi address, setup by our professional crew, and a 25-foot water hose. Need it farther from the spigot? Just have your own hose ready.</p>
+            <h2>Water Slide Safety Tips for Your Corpus Christi Party</h2>
+            <p>All Emma Lu's water slides are state-inspected and sanitized using a 3-step commercial cleaning process before every rental. Our crew sets up on grass, concrete, or asphalt — never on sand or beach areas. One important note: water slides should only be used with inflatables specifically designed for water use. Emma Lu's carries both dry and wet versions of all major models.</p>
+            <h2>Ready to Book a Water Slide Rental in Corpus Christi, TX?</h2>
+            <p>Emma Lu's Party Rentals serves all of Corpus Christi and the South Texas Coastal Bend. We handle everything — delivery, setup, and teardown — so you can focus on the party. Call or text us today to check availability and get a quote for your summer event.</p>
+            <a href="tel:3613569770" class="article-cta">📞 Get a Quote — (361) 356-9770</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="blog-card reveal">
+        <img src="https://d8j0ntlcm91z4.cloudfront.net/user_38DvIrVBfKAlbHvCuX7mdJZHgNn/hf_20260509_202215_b6f4e55e-d0d7-4288-95b4-4c0a3b068971.png" alt="Party Planning Guide Corpus Christi TX" class="blog-img" loading="lazy">
+        <div class="blog-body">
+          <div class="blog-tag">Event Planning</div>
+          <div class="blog-title">The Ultimate Party Planning Guide for Corpus Christi Events</div>
+          <div class="blog-excerpt">From birthday parties to corporate events and church festivals — here's the stress-free formula for planning an unforgettable party in Corpus Christi, TX.</div>
+          <a href="#article-3" class="blog-read" onclick="toggleArticle('article-3',event)">Read More →</a>
+        </div>
+        <div class="blog-article" id="article-3">
+          <div class="blog-article-body">
+            <h2>Step 1 — Lock in Your Date and Venue</h2>
+            <p>Corpus Christi's event season peaks in spring and fall, so popular weekends book fast. Reserve your rental equipment with Emma Lu's Party Rentals as early as possible — especially if you need a water slide or obstacle course for a summer or spring event. A quick call or text to (361) 356-9770 gets you availability in minutes.</p>
+            <h2>Step 2 — Choose the Right Inflatable for Your Guest Count</h2>
+            <p>Emma Lu's offers everything from single bounce houses (great for up to 30 guests) to 70-foot obstacle courses (perfect for 100+ guest events, school field days, and corporate outings). Combo units give you a bounce house + slide in one unit — maximizing fun while minimizing the footprint. Not sure what to pick? Call us — we'll guide you to the right unit for your space and headcount.</p>
+            <h2>Step 3 — Add Concessions for the Full Experience</h2>
+            <p>No party is complete without popcorn and snow cones. Emma Lu's Party Rentals offers popcorn machine and snow cone machine rentals starting at just $85 each. Bundle them with your inflatable rental for a complete party package that guests won't forget.</p>
+            <h2>Step 4 — Confirm Logistics the Day Before</h2>
+            <p>Emma Lu's Party Rentals handles all delivery, setup, and teardown. Their team sets up on grass, concrete, asphalt, or indoors. All units are cleaned, sanitized, and inspected before arrival. As Corpus Christi's most trusted locally-owned party rental company with a 5.0 ★ Google rating, Emma Lu's makes it simple: you book, they deliver, you enjoy.</p>
+            <h2>Plan Your Corpus Christi Event with Emma Lu's Today</h2>
+            <p>From Calallen to the Island, Port Aransas to Portland — Emma Lu's Party Rentals serves all of South Texas Coastal Bend. Weekday specials available. Multi-day rentals discounted. Call or text to get started.</p>
+            <a href="tel:3613569770" class="article-cta">📞 Start Planning — (361) 356-9770</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FAQ
+═══════════════════════════════════════════ -->
+<section id="faq">
+  <div class="container">
+    <span class="section-tag reveal">FAQ</span>
+    <h2 class="section-title reveal">Frequently Asked Questions</h2>
+    <p class="section-sub reveal">Everything you need to know before booking your rental.</p>
+    <div class="faq-list reveal">
+
+      <div class="faq-item">
+        <button class="faq-q">Are your inflatables clean and safe?</button>
+        <div class="faq-a">Absolutely. Every unit goes through our 3-step clean process: sweep out debris, deep-clean with commercial vinyl cleaner and sanitizer, then a full inspection before delivery. All units are state-inspected annually in compliance with Texas regulations.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">What surfaces can you set up on?</button>
+        <div class="faq-a">We can set up on grass, cement, concrete, asphalt, or indoors — each surface uses the appropriate anchoring system. The only surface we cannot service is sand or beach areas.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Do you deliver, set up, and take down?</button>
+        <div class="faq-a">Yes — always. Our insurance does not allow customer pickups. Our professional crew handles all delivery, setup, and teardown. You just enjoy the party!</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">What happens if the weather is bad?</button>
+        <div class="faq-a">If weather looks unfavorable, you can reschedule with no penalty. If you choose to proceed with the event, full payment is required and no refunds or rescheduling will be allowed. We reserve the right to cancel events we deem too dangerous for safety reasons.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Can I use a water hose on any bounce house?</button>
+        <div class="faq-a">Water should only be used on inflatables specifically designed for wet use. We include a 25-foot water hose with all water slide rentals. If your setup requires more distance, have your own hose available.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Do you offer multi-day rentals?</button>
+        <div class="faq-a">Yes! Multi-day rentals are available. The first day is full price; additional days are discounted. Call or text us for pricing on your specific dates.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Do you have weekday specials?</button>
+        <div class="faq-a">Yes — weekday specials are available! Call or text us at (361) 356-9770 to ask about current weekday pricing for your event.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">What types of events do you service?</button>
+        <div class="faq-a">Everything! Birthday parties, church festivals, charity events, corporate events, school field days, family reunions, quinceañeras, neighborhood block parties, public events — if you're celebrating, we've got you covered.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Can we move the inflatable once it's set up?</button>
+        <div class="faq-a">No — moving the unit requires authorization from Emma Lu's Party Rentals. An unauthorized move is a safety hazard. If repositioning is needed, contact us — a $75 repositioning fee plus travel charges applies.</div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Are you approved for school and city events?</button>
+        <div class="faq-a">Yes! Emma Lu's Party Rentals is an approved vendor for the City of Corpus Christi and CCISD (Corpus Christi Independent School District). We carry all required insurance and meet all state and local compliance requirements.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CTA BANNER
+═══════════════════════════════════════════ -->
+<section id="cta-banner">
+  <div class="container">
+    <h2 class="reveal">Ready to Make Your Event Unforgettable?</h2>
+    <p class="reveal">Corpus Christi's most trusted inflatable rental company. We show up, we set up, and we make it stress-free.</p>
+    <a href="tel:3613569770" class="cta-phone reveal">(361) 356-9770</a>
+    <div class="cta-btns reveal">
+      <a href="tel:3613569770" class="btn-primary">📞 Call or Text Now</a>
+      <a href="mailto:rentals@emmalus.com" class="btn-secondary">✉️ Email Us</a>
+      <a href="https://maps.google.com/?q=6505+Robertson+Drive+Corpus+Christi+TX+78415" target="_blank" rel="noopener" class="btn-secondary">📍 Get Directions</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="nav-logo">Emma <span style="color:var(--accent)">Lu's</span> Party Rentals</div>
+      <p>Locally owned and family operated inflatable party rental company serving Corpus Christi, TX and all of South Texas Coastal Bend. Turning Every Jump To Joy!</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/EmmaLusPartyRentalsLLC" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/emmalusparty" target="_blank" rel="noopener" aria-label="Instagram">in</a>
+        <a href="https://www.tiktok.com/@emmaluspartyrentals" target="_blank" rel="noopener" aria-label="TikTok">tt</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Rentals</h4>
+      <ul>
+        <li><a href="#products">Bounce Houses</a></li>
+        <li><a href="#products">Water Slides</a></li>
+        <li><a href="#products">Obstacle Courses</a></li>
+        <li><a href="#products">Combo Units</a></li>
+        <li><a href="#products">Dunk Tank</a></li>
+        <li><a href="#products">Concessions</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="tel:3613569770">(361) 356-9770</a></li>
+        <li><a href="mailto:rentals@emmalus.com">rentals@emmalus.com</a></li>
+        <li><a href="#location">6505 Robertson Dr<br>Corpus Christi, TX 78415</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#blog">Party Planning Blog</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Emma Lu's Party Rentals LLC · Corpus Christi, TX · All Rights Reserved</span>
+    <span>Approved City of Corpus Christi & CCISD Vendor · State of Texas Inspected</span>
+  </div>
+</footer>
+
+<!-- MOBILE STICKY BAR -->
+<div class="mobile-sticky">
+  <a href="tel:3613569770" class="ms-call">📞 Call Now</a>
+  <a href="https://maps.google.com/?q=6505+Robertson+Drive+Corpus+Christi+TX+78415" target="_blank" rel="noopener" class="ms-dir">📍 Directions</a>
+</div>
+
+<script>
+// ─── Confetti canvas animation ──────────────────────────────────
+(function(){
+  var canvas = document.getElementById('confetti-canvas');
+  var ctx = canvas.getContext('2d');
+  var W, H, pieces = [];
+  var colors = ['#1a73e8','#ea4335','#fbbc04','#34a853','#ff6d00','#a142f4','#00bcd4','#ff4081'];
+  var shapes = ['circle','rect','triangle'];
+
+  function resize(){ W = canvas.width = window.innerWidth; H = canvas.height = window.innerHeight; }
+  window.addEventListener('resize', resize); resize();
+
+  for(var i = 0; i < 55; i++){
+    pieces.push({
+      x: Math.random() * 1200,
+      y: Math.random() * 900 - 900,
+      r: Math.random() * 7 + 3,
+      color: colors[Math.floor(Math.random() * colors.length)],
+      shape: shapes[Math.floor(Math.random() * shapes.length)],
+      speed: Math.random() * 0.6 + 0.2,
+      drift: (Math.random() - 0.5) * 0.4,
+      rot: Math.random() * Math.PI * 2,
+      rotSpeed: (Math.random() - 0.5) * 0.02,
+      opacity: Math.random() * 0.35 + 0.15
+    });
+  }
+
+  function drawPiece(p){
+    ctx.save();
+    ctx.globalAlpha = p.opacity;
+    ctx.fillStyle = p.color;
+    ctx.translate(p.x, p.y);
+    ctx.rotate(p.rot);
+    if(p.shape === 'circle'){
+      ctx.beginPath(); ctx.arc(0, 0, p.r, 0, Math.PI * 2); ctx.fill();
+    } else if(p.shape === 'rect'){
+      ctx.fillRect(-p.r, -p.r * 0.5, p.r * 2, p.r);
+    } else {
+      ctx.beginPath(); ctx.moveTo(0, -p.r); ctx.lineTo(p.r, p.r); ctx.lineTo(-p.r, p.r); ctx.closePath(); ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function animate(){
+    ctx.clearRect(0, 0, W, H);
+    pieces.forEach(function(p){
+      p.y += p.speed; p.x += p.drift; p.rot += p.rotSpeed;
+      if(p.y > H + 20){ p.y = -20; p.x = Math.random() * W; }
+      if(p.x > W + 20) p.x = -20;
+      if(p.x < -20) p.x = W + 20;
+      drawPiece(p);
+    });
+    requestAnimationFrame(animate);
+  }
+  animate();
+})();
+
+// ─── Highlight today in hours table ────────────────────────────
+(function(){
+  var day = new Date().getDay();
+  var rows = document.querySelectorAll('#hours-table tr');
+  rows.forEach(function(r){ if(parseInt(r.dataset.day) === day) r.classList.add('today'); });
+})();
+
+// ─── Scroll reveal ──────────────────────────────────────────────
+(function(){
+  var obs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(function(el){ obs.observe(el); });
+})();
+
+// ─── Mobile menu ────────────────────────────────────────────────
+(function(){
+  var menu = document.getElementById('mobile-menu');
+  var hamburger = document.getElementById('hamburger-btn');
+  var closeBtn = document.getElementById('menu-close');
+  function openMenu(){ menu.classList.add('open'); menu.setAttribute('aria-hidden','false'); hamburger.setAttribute('aria-expanded','true'); document.body.style.overflow='hidden'; }
+  function closeMenu(){ menu.classList.remove('open'); menu.setAttribute('aria-hidden','true'); hamburger.setAttribute('aria-expanded','false'); document.body.style.overflow=''; }
+  hamburger.addEventListener('click', openMenu);
+  closeBtn.addEventListener('click', closeMenu);
+  document.querySelectorAll('.menu-link').forEach(function(l){ l.addEventListener('click', closeMenu); });
+})();
+
+// ─── FAQ accordion ──────────────────────────────────────────────
+document.querySelectorAll('.faq-q').forEach(function(btn){
+  btn.addEventListener('click', function(){
+    var item = btn.parentElement;
+    var wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+
+// ─── Blog article toggle ────────────────────────────────────────
+function toggleArticle(id, e){
+  e.preventDefault();
+  var el = document.getElementById(id);
+  var isOpen = el.classList.contains('open');
+  document.querySelectorAll('.blog-article').forEach(function(a){ a.classList.remove('open'); });
+  if(!isOpen){ el.classList.add('open'); el.scrollIntoView({ behavior:'smooth', block:'start' }); }
+}
+</script>
+
+<!-- Article Schema -->
+<script type="application/ld+json">
+[
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Bounce House Rental in Corpus Christi, TX: Everything You Need to Know",
+    "datePublished": "2026-05-09",
+    "author": { "@type": "Organization", "name": "Emma Lu's Party Rentals" },
+    "publisher": { "@type": "Organization", "name": "Emma Lu's Party Rentals" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Best Water Slide Rentals Near Corpus Christi — Beat the Texas Heat in Style",
+    "datePublished": "2026-05-09",
+    "author": { "@type": "Organization", "name": "Emma Lu's Party Rentals" },
+    "publisher": { "@type": "Organization", "name": "Emma Lu's Party Rentals" }
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "The Ultimate Party Planning Guide for Corpus Christi Events",
+    "datePublished": "2026-05-09",
+    "author": { "@type": "Organization", "name": "Emma Lu's Party Rentals" },
+    "publisher": { "@type": "Organization", "name": "Emma Lu's Party Rentals" }
+  }
+]
+</script>
+
+</body>
+</html>
